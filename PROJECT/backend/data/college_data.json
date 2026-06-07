@@ -1,0 +1,152 @@
+[
+  {
+    "id": "portal_001",
+    "category": "portals",
+    "title": "Student Portal",
+    "content": "The KMIT student portal is available at portal.kmit.in. Students can access attendance records, internal marks, fee payment, exam schedules, and hall tickets through the portal. Login with your roll number and date of birth as password."
+  },
+  {
+    "id": "portal_002",
+    "category": "portals",
+    "title": "Attendance Portal",
+    "content": "KMIT attendance is tracked on the student portal at portal.kmit.in. Minimum attendance requirement is 75% to be eligible for semester examinations. Students with attendance below 75% will be detained. Attendance is updated daily by faculty. Students can view subject-wise attendance on the portal."
+  },
+  {
+    "id": "exam_001",
+    "category": "exams",
+    "title": "Mid-Term Examinations",
+    "content": "KMIT conducts two mid-term examinations per semester. Mid-1 is held approximately 6 weeks after the semester begins and Mid-2 is held around the 12th week. Each mid-term is 2 hours long and covers the syllabus up to that point. Results are available on the student portal within one week of the exam."
+  },
+  {
+    "id": "exam_002",
+    "category": "exams",
+    "title": "End Semester Examinations (JNTUH)",
+    "content": "End semester examinations are conducted by JNTUH (Jawaharlal Nehru Technological University Hyderabad). They are held at the end of each semester. Hall tickets must be downloaded from the student portal. Students must carry their hall ticket and college ID to the examination hall. Minimum 75% attendance is required to be eligible."
+  },
+  {
+    "id": "exam_003",
+    "category": "exams",
+    "title": "Exam Hall Ticket",
+    "content": "Hall tickets for end semester exams are issued through the KMIT student portal and the JNTUH portal. Students must download and print their hall ticket before the exam. Carry the hall ticket and a valid college ID to every exam. Hall tickets are typically released 2 weeks before the exam schedule begins."
+  },
+  {
+    "id": "event_001",
+    "category": "events",
+    "title": "Aaghaz Cultural Festival",
+    "content": "Aaghaz is KMIT's annual cultural festival. It features music, dance, drama, art, literary, and fashion events. Students from colleges across Hyderabad participate. The festival is typically held in February or March every year at the KMIT auditorium and open grounds. It is a two to three day event."
+  },
+  {
+    "id": "event_002",
+    "category": "events",
+    "title": "Kshitij Technical Symposium",
+    "content": "Kshitij is KMIT's annual technical symposium featuring hackathons, coding contests, paper presentations, project exhibitions, debugging challenges, and technical quizzes. It is organized by student technical clubs and faculty coordinators. Kshitij is held annually, typically in February."
+  },
+  {
+    "id": "event_003",
+    "category": "events",
+    "title": "Fresher's Day",
+    "content": "KMIT celebrates Fresher's Day (Freshers Party) to welcome new students every academic year. It is organized by second year students and includes cultural performances, games, and a welcome ceremony. First year students get to showcase their talents."
+  },
+  {
+    "id": "dept_001",
+    "category": "departments",
+    "title": "Department of Computer Science and Engineering (CSE)",
+    "content": "KMIT's CSE department offers B.Tech in Computer Science and Engineering. Specializations available in AI and Machine Learning, and Data Science. The department has highly qualified faculty, state-of-the-art computer labs, and strong industry connections. Programs are affiliated to JNTUH."
+  },
+  {
+    "id": "dept_002",
+    "category": "departments",
+    "title": "Department of Information Technology (IT)",
+    "content": "KMIT's IT department offers B.Tech in Information Technology. The department focuses on software development, web technologies, networking, databases, and information systems. Strong industry connections with regular guest lectures, internship tie-ups, and placement drives."
+  },
+  {
+    "id": "dept_003",
+    "category": "departments",
+    "title": "Department of Electronics and Communication Engineering (ECE)",
+    "content": "KMIT's ECE department offers B.Tech in Electronics and Communication Engineering. Covers VLSI, embedded systems, signal processing, and communications. Equipped with advanced electronics labs affiliated to JNTUH."
+  },
+  {
+    "id": "dept_004",
+    "category": "departments",
+    "title": "Department of Electrical and Electronics Engineering (EEE)",
+    "content": "KMIT's EEE department offers B.Tech in Electrical and Electronics Engineering. Covers power systems, control systems, electrical machines, and power electronics. Affiliated to JNTUH."
+  },
+  {
+    "id": "facility_001",
+    "category": "facilities",
+    "title": "Library",
+    "content": "KMIT library is open from 9:00 AM to 6:00 PM on working days. It has over 50,000 books, journals, and digital resources including e-books and online databases. Students can borrow up to 3 books for 14 days. Library cards are issued at the beginning of each academic year. Located on the second floor of the main building."
+  },
+  {
+    "id": "facility_002",
+    "category": "facilities",
+    "title": "Cafeteria and Canteen",
+    "content": "KMIT cafeteria (canteen) is open from 8:00 AM to 5:00 PM on working days. It serves breakfast, lunch, snacks, and beverages. Both vegetarian and non-vegetarian options are available. The canteen is located on the ground floor near the main entrance. Reasonable prices for students."
+  },
+  {
+    "id": "facility_003",
+    "category": "facilities",
+    "title": "Computer Labs",
+    "content": "KMIT has multiple air-conditioned computer labs equipped with high-configuration systems running Windows and Linux. Labs are open to students from 9 AM to 5 PM on working days. Some labs are available after hours for final year project work with prior permission."
+  },
+  {
+    "id": "facility_004",
+    "category": "facilities",
+    "title": "Wi-Fi and Internet",
+    "content": "KMIT campus has high-speed Wi-Fi coverage across all academic buildings, labs, and common areas. Students can connect using their college credentials (roll number and password). Internet is available during college hours (8 AM to 6 PM). Contact the IT department (it-support@kmit.in) for connectivity issues."
+  },
+  {
+    "id": "contact_001",
+    "category": "contact",
+    "title": "College Contact Information",
+    "content": "KMIT (Keshav Memorial Institute of Technology) is located at 3-5-1026, Narayanaguda, Hyderabad, Telangana - 500029. Phone: 040-23222666. Email: principal@kmit.in. Website: www.kmit.in. College office working hours: Monday to Saturday, 9:00 AM to 5:00 PM."
+  },
+  {
+    "id": "academics_001",
+    "category": "academics",
+    "title": "Academic Calendar",
+    "content": "The KMIT academic year follows JNTUH calendar and is divided into two semesters. Odd semester (I and III year) runs from July to November. Even semester runs from December to April. The detailed academic calendar including important dates, holidays, and exam schedules is published on the KMIT website at the beginning of each academic year."
+  },
+  {
+    "id": "placement_001",
+    "category": "placements",
+    "title": "Training and Placement Cell",
+    "content": "KMIT Training and Placement Cell (T&P) facilitates campus recruitment for eligible final year students. Companies that have recruited from KMIT include TCS, Infosys, Wipro, Accenture, Deloitte, Amazon, Capgemini, HCL, Cognizant, and many more. The placement cell conducts mock interviews, aptitude training, resume building workshops, and group discussion sessions to prepare students."
+  },
+  {
+    "id": "placement_002",
+    "category": "placements",
+    "title": "Placement Eligibility",
+    "content": "To be eligible for campus placements at KMIT, students must have a minimum of 60% aggregate marks throughout (10th, 12th, and B.Tech semesters), no active backlogs, and minimum 75% attendance. Some companies have specific cutoffs — students must check individual company requirements. Register for placements with the T&P cell in your third year."
+  },
+  {
+    "id": "clubs_001",
+    "category": "clubs",
+    "title": "Student Clubs and Technical Associations",
+    "content": "KMIT has several active student clubs including: CodeChef Campus Chapter (competitive programming), GDSC - Google Developer Student Club (tech workshops and builds), IEEE Student Branch (technical projects and seminars), NSS National Service Scheme (community service), Literary Club, Drama Club, and Sports Club. Each club conducts regular events, workshops, and hackathons."
+  },
+  {
+    "id": "fee_001",
+    "category": "fee",
+    "title": "Fee Payment",
+    "content": "Tuition fee and other dues can be paid online through the KMIT student portal (portal.kmit.in) using net banking, UPI, or debit/credit card. Fee payment deadlines are announced at the beginning of each semester. Late fee payment attracts a penalty of Rs. 100 per day. Students can also pay at the college accounts section in person. Fee receipts are available on the portal."
+  },
+  {
+    "id": "transport_001",
+    "category": "transport",
+    "title": "College Transport / Bus Facility",
+    "content": "KMIT provides bus facility for students from various locations across Hyderabad and Secunderabad including Ameerpet, Dilsukhnagar, LB Nagar, Kukatpally, Miyapur, Uppal, and surrounding areas. Bus routes, stops, and timings are announced at the beginning of each academic year. Students must register and pay bus fees at the beginning of the year. Contact the transport office for route details."
+  },
+  {
+    "id": "grievance_001",
+    "category": "administration",
+    "title": "Student Grievance Redressal",
+    "content": "KMIT has a formal student grievance redressal mechanism. Students with academic grievances can approach their class counselor, department HOD, or submit complaints online through the student portal. An Anti-Ragging Committee and an Internal Complaints Committee (ICC) are also active. All complaints are handled confidentially. For urgent issues, contact the principal's office directly."
+  },
+  {
+    "id": "scholarship_001",
+    "category": "academics",
+    "title": "Scholarships and Fee Reimbursement",
+    "content": "KMIT students can avail government scholarships including TS ePass (Telangana Post Matric Scholarship) for SC, ST, BC, EBC, and minority students. Students must apply online through the scholarship portal at the beginning of each academic year. Submit required documents (income certificate, caste certificate, Aadhaar, bank details) to the scholarship section. Deadline and procedure are announced each year."
+  }
+]

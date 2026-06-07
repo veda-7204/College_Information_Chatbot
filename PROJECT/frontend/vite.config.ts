@@ -1,0 +1,18 @@
+import { defineConfig } from "vite";
+
+export default defineConfig({
+  build: {
+    outDir: "dist",
+    rollupOptions: {
+      input: "index.html",
+    },
+  },
+  server: {
+    port: 5173,
+    proxy: {
+      "/chat": "http://localhost:5000",
+      "/health": "http://localhost:5000",
+      "/metrics": "http://localhost:5000",
+    },
+  },
+});
